@@ -1,0 +1,422 @@
+@property --glow {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: rgba(120, 100, 255, 0.28);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: --glow 0.6s ease;
+  background:
+    repeating-linear-gradient(90deg, #f5d76e 0 48px, transparent 48px 110px) 0 calc(100% - 32px) / 100% 4px no-repeat,
+    linear-gradient(#2a3563, #2a3563) 0 calc(100% - 70px) / 100% 3px no-repeat,
+    linear-gradient(#090c17, #090c17) 0 100% / 100% 70px no-repeat,
+    linear-gradient(90deg, transparent 0 108px, rgba(255,209,102,0.9) 108px 112px, transparent 112px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 136px, rgba(255,209,102,0.9) 136px 140px, transparent 140px 700px) 0 calc(100% - 130px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 125px, rgba(255,209,102,0.9) 125px 129px, transparent 129px 700px) 0 calc(100% - 136px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 448px, rgba(255,209,102,0.9) 448px 452px, transparent 452px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 486px, rgba(255,209,102,0.9) 486px 490px, transparent 490px 700px) 0 calc(100% - 130px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 470px, rgba(255,209,102,0.9) 470px 474px, transparent 474px 700px) 0 calc(100% - 136px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 28px, rgba(255,209,102,0.9) 28px 32px, transparent 32px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 66px, rgba(255,209,102,0.9) 66px 70px, transparent 70px 700px) 0 calc(100% - 170px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 50px, rgba(255,209,102,0.9) 50px 54px, transparent 54px 700px) 0 calc(100% - 160px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 278px, rgba(255,209,102,0.9) 278px 282px, transparent 282px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 306px, rgba(255,209,102,0.9) 306px 310px, transparent 310px 700px) 0 calc(100% - 170px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 295px, rgba(255,209,102,0.9) 295px 299px, transparent 299px 700px) 0 calc(100% - 160px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 618px, rgba(255,209,102,0.9) 618px 622px, transparent 622px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 666px, rgba(255,209,102,0.9) 666px 670px, transparent 670px 700px) 0 calc(100% - 170px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 645px, rgba(255,209,102,0.9) 645px 649px, transparent 649px 700px) 0 calc(100% - 160px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 178px, rgba(255,209,102,0.9) 178px 182px, transparent 182px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 236px, rgba(255,209,102,0.9) 236px 240px, transparent 240px 700px) 0 calc(100% - 210px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 210px, rgba(255,209,102,0.9) 210px 214px, transparent 214px 700px) 0 calc(100% - 184px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 348px, rgba(255,209,102,0.9) 348px 352px, transparent 352px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 406px, rgba(255,209,102,0.9) 406px 410px, transparent 410px 700px) 0 calc(100% - 210px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 380px, rgba(255,209,102,0.9) 380px 384px, transparent 384px 700px) 0 calc(100% - 184px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 528px, rgba(255,209,102,0.9) 528px 532px, transparent 532px 700px) 0 calc(100% - 100px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 576px, rgba(255,209,102,0.9) 576px 580px, transparent 580px 700px) 0 calc(100% - 210px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 555px, rgba(255,209,102,0.9) 555px 559px, transparent 559px 700px) 0 calc(100% - 184px) / 700px 6px repeat-x,
+    linear-gradient(90deg, transparent 0px 100px, #0b1024 100px 150px, transparent 150px 440px, #0b1024 440px 500px, transparent 500px 700px) 0 calc(100% - 70px) / 700px 110px repeat-x,
+    linear-gradient(90deg, transparent 0px 20px, #0b1024 20px 80px, transparent 80px 270px, #0b1024 270px 320px, transparent 320px 610px, #0b1024 610px 680px, transparent 680px 700px) 0 calc(100% - 70px) / 700px 150px repeat-x,
+    linear-gradient(90deg, transparent 0px 170px, #0b1024 170px 250px, transparent 250px 340px, #0b1024 340px 420px, transparent 420px 520px, #0b1024 520px 590px, transparent 590px 700px) 0 calc(100% - 70px) / 700px 190px repeat-x,
+    linear-gradient(90deg, transparent 0px 0px, #1a2347 0px 60px, transparent 60px 130px, #1a2347 130px 190px, transparent 190px 300px, #1a2347 300px 360px, transparent 360px 430px, #1a2347 430px 490px, transparent 490px 520px) 0 calc(100% - 70px) / 520px 90px repeat-x,
+    linear-gradient(90deg, transparent 0px 60px, #1a2347 60px 130px, transparent 130px 190px, #1a2347 190px 300px, transparent 300px 360px, #1a2347 360px 430px, transparent 430px 520px) 0 calc(100% - 70px) / 520px 140px repeat-x,
+    radial-gradient(ellipse 70% 38% at 50% 100%, var(--glow), transparent),
+    radial-gradient(circle at 85% 14%, #fff7d6 0 18px, transparent 19px),
+    radial-gradient(circle at 85% 14%, rgba(255,247,214,0.28), transparent 170px),
+    radial-gradient(circle at 8% 10%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 15% 26%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 22% 8%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 30% 20%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 38% 12%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 46% 30%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 54% 9%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 61% 24%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 68% 14%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 74% 34%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 92% 28%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 96% 8%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 12% 38%, #fff 0 1px, transparent 1.6px),
+    radial-gradient(circle at 80% 6%, #fff 0 1px, transparent 1.6px),
+    linear-gradient(180deg, #050816 0%, #141b3a 60%, #2a2150 100%);
+  background-attachment: fixed;
+}
+
+body:has(.light.red.on),
+body:has(.lamp.red.on) {
+  --glow: rgba(255, 77, 77, 0.42);
+}
+
+body:has(.light.yellow.on),
+body:has(.lamp.yellow.on) {
+  --glow: rgba(255, 207, 63, 0.4);
+}
+
+body:has(.light.green.on),
+body:has(.lamp.green.on) {
+  --glow: rgba(63, 224, 127, 0.38);
+}
+
+.traffic {
+  width: 320px;
+  margin: 40px auto;
+  padding: 32px 24px 24px;
+  background: rgba(10, 14, 28, 0.55);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  position: relative;
+  display: block;
+  width: fit-content;
+  margin: 0 auto 50px;
+  padding: 18px 24px;
+  background: linear-gradient(150deg, #3b4350, #1c2129);
+  border: 3px solid #4a5361;
+  border-radius: 28px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), inset 0 2px 0 rgba(255, 255, 255, 0.15);
+}
+
+.box::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 18px;
+  height: 40px;
+  margin-left: -9px;
+  background: #3b4350;
+}
+
+.light {
+  width: 76px;
+  height: 76px;
+  margin: 16px auto;
+  border: 6px solid #0b0e14;
+  border-radius: 50%;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.light.red {
+  background: #3b1d1f;
+}
+
+.light.yellow {
+  background: #3d3520;
+}
+
+.light.green {
+  background: #1b3a2a;
+}
+
+.light.red.on {
+  background: #ff4d4d;
+  box-shadow: 0 0 35px 10px rgba(255, 77, 77, 0.6);
+}
+
+.light.yellow.on {
+  background: #ffcf3f;
+  box-shadow: 0 0 35px 10px rgba(255, 207, 63, 0.6);
+}
+
+.light.green.on {
+  background: #3fe07f;
+  box-shadow: 0 0 35px 10px rgba(63, 224, 127, 0.55);
+}
+
+.text {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 8px 30px;
+  background: #0a0e16;
+  border-radius: 14px;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.text.red {
+  color: #ff4d4d;
+}
+
+.text.yellow {
+  color: #ffcf3f;
+}
+
+.text.green {
+  color: #3fe07f;
+}
+
+.traffic button {
+  margin: 4px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.tl {
+  --night: #11151c;
+  --metal: #262c36;
+  --metal-edge: #3a424f;
+  --ink: #eef2f7;
+  --muted: #8b96a8;
+  --focus: #ffd166;
+  --red: #ff4d4d;
+  --red-off: #3b1d1f;
+  --red-glow: rgba(255, 77, 77, 0.65);
+  --yellow: #ffcf3f;
+  --yellow-off: #3d3520;
+  --yellow-glow: rgba(255, 207, 63, 0.6);
+  --green: #3fe07f;
+  --green-off: #1b3a2a;
+  --green-glow: rgba(63, 224, 127, 0.55);
+  width: min(360px, calc(100% - 32px));
+  margin: 40px auto;
+  padding: 36px 24px 28px;
+  background: rgba(10, 14, 28, 0.55);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--ink);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+  text-align: center;
+}
+
+.signal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.housing {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 30px 26px 22px;
+  background: var(--metal);
+  border: 3px solid var(--metal-edge);
+  border-radius: 30px;
+  box-shadow: inset 0 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+.slot {
+  position: relative;
+  width: 78px;
+  height: 78px;
+}
+
+.slot::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: -9px;
+  right: -9px;
+  height: 46px;
+  border-top: 9px solid var(--metal-edge);
+  border-radius: 50% 50% 0 0;
+  box-shadow: 0 -3px 0 rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+
+.lamp {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--off);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.35);
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.lamp::after {
+  content: "";
+  position: absolute;
+  top: 12%;
+  left: 18%;
+  width: 34%;
+  height: 24%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  transform: rotate(-30deg);
+  transition: background-color 0.4s ease;
+}
+
+.lamp.on {
+  background: var(--on);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.2), 0 0 34px 10px var(--glow);
+}
+
+.lamp.on::after {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.lamp.red {
+  --on: var(--red);
+  --off: var(--red-off);
+  --glow: var(--red-glow);
+}
+
+.lamp.yellow {
+  --on: var(--yellow);
+  --off: var(--yellow-off);
+  --glow: var(--yellow-glow);
+}
+
+.lamp.green {
+  --on: var(--green);
+  --off: var(--green-off);
+  --glow: var(--green-glow);
+}
+
+.pole {
+  position: relative;
+  width: 18px;
+  height: 44px;
+  background: var(--metal-edge);
+}
+
+.pole::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 96px;
+  height: 12px;
+  margin-left: -48px;
+  background: var(--metal);
+  border-radius: 6px 6px 0 0;
+}
+
+.sign {
+  margin: 30px 0 0;
+  padding: 10px 36px;
+  display: inline-block;
+  background: var(--metal);
+  border-radius: 16px;
+  font-size: 34px;
+  font-weight: 800;
+  transition: color 0.4s ease, text-shadow 0.4s ease;
+}
+
+.sign.red {
+  color: var(--red);
+  text-shadow: 0 0 18px var(--red-glow);
+}
+
+.sign.yellow {
+  color: var(--yellow);
+  text-shadow: 0 0 18px var(--yellow-glow);
+}
+
+.sign.green {
+  color: var(--green);
+  text-shadow: 0 0 18px var(--green-glow);
+}
+
+.timer {
+  width: 200px;
+  height: 6px;
+  margin: 22px auto 26px;
+  background: var(--metal);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.timer-fill {
+  display: block;
+  height: 100%;
+  background: var(--muted);
+  transform-origin: right center;
+  animation-name: drain;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes drain {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+.tl-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tl button {
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 22px;
+  border: 1.5px solid var(--metal-edge);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.2s ease;
+}
+
+.tl button:hover {
+  border-color: var(--muted);
+}
+
+.tl button:active {
+  transform: scale(0.96);
+}
+
+.tl button.primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--night);
+}
+
+.tl button.ghost {
+  color: var(--muted);
+}
+
+.tl button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lamp,
+  .lamp::after,
+  .sign,
+  .tl button {
+    transition: none;
+  }
+}
