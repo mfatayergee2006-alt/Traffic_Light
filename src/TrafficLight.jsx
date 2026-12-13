@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./TrafficLight.css";
 
-const nextColor = { red: "yellow", yellow: "green", green: "red" };
+const sequence = ["red","yellow","green","yellow"]
 const labels = { red: "Stop", green: "Go", yellow: "Ready" };
 const order = ["red", "yellow", "green"];
 const seconds = 3;
@@ -17,11 +17,13 @@ function Lamp(props) {
 }
 
 export default function TrafficLight() {
-  const [color, setColor] = useState("red");
+  const [step, setStep] = useState(0);
   const [auto, setAuto] = useState(true);
 
+  const color = sequence[step];
+
   function goNext() {
-    setColor(nextColor[color]);
+    setStep((step + 1)% sequence.length);
   }
 
   function toggleAuto() {
@@ -46,7 +48,7 @@ export default function TrafficLight() {
       <div className="timer">
         {auto ? (
           <span
-            key={color}
+            key={step}
             className="timer-fill"
             style={{ animationDuration: seconds + "s" }}
             onAnimationEnd={goNext}
